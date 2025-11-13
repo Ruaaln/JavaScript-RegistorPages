@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Lesson_4 Register</title>
+  </head>
+  <body>
+    <div id="messageBox" class="message-box"></div>
+
+    <div class="register-container" id="registerContainer">
+      <div class="form-wrapper sign-in active" id="signInForm">
+        <div class="form-header">Sign In</div>
+        <form class="form-body">
+          <div class="input-group">
+            <label for="signInEmail">Email</label>
+            <input type="email" id="signInEmail" required />
+          </div>
+
+          <div class="input-group">
+            <label for="signInPassword">Password</label>
+            <input type="password" id="signInPassword" required />
+          </div>
+          <button class="btn" type="submit" id="SingInBtn">Sign In</button>
+        </form>
+      </div>
+
+      <div class="form-wrapper sign-up" id="signUpForm">
+        <div class="form-header">Sign Up</div>
+        <form class="form-body">
+          <div class="input-group">
+            <label for="signUpName">Name</label>
+            <input type="text" id="signUpName" required />
+          </div>
+
+          <div class="input-group">
+            <label for="signUpSurname">Surname</label>
+            <input type="text" id="signUpSurname" required />
+          </div>
+
+          <div class="input-group">
+            <label for="signUpEmail">Email</label>
+            <input type="email" id="signUpEmail" required />
+          </div>
+
+          <div class="input-group">
+            <label for="signUpPassword">Password</label>
+            <input type="password" id="signUpPassword" required />
+          </div>
+
+          <div class="input-group">
+            <label for="signUpRepeat">Password (Repeat)</label>
+            <input type="password" id="signUpRepeat" required />
+          </div>
+
+          <div class="input-group checkbox-group">
+            <input type="checkbox" id="signUpTerms" required />
+            <label for="signUpTerms">I have read and accept the terms</label>
+          </div>
+
+          <button class="btn" type="submit" id="SingUpBtn">Sign Up</button>
+        </form>
+      </div>
+
+      <div class="form-footer">
+        <button class="btn toggle-btn" id="toggleBtn">Go to Sign Up</button>
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
